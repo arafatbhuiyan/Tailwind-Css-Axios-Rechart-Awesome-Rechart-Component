@@ -9,7 +9,7 @@ const pricingPromice = fetch('PricingData.json')
 
 const App = () => {
     return (
-        <div>
+        <div className=' mb-6'>
             <header>
                <Navbar></Navbar> 
             </header>
