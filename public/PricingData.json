@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Basic",
+    "price": 20,
+    "billing": " $ Per Month",
+    "description": "Perfect for beginners who want to start their fitness journey.",
+    "features": [
+      "Access to gym equipment",
+      "Cardio section access",
+      "Locker facility",
+      "Open gym access (6AM - 10PM)",
+      "1 fitness assessment per month",
+      "Free Wi-Fi access",
+      "Mobile app access",
+      "Basic workout guidance",
+      "Access to stretching area"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Standard",
+    "price": 40,
+    "billing": " $ Per Month",
+    "description": "Great for regular users who want more training options.",
+    "features": [
+      "Full gym equipment access",
+      "Cardio and strength training area",
+      "Locker and shower facility",
+      "Group classes (Yoga, HIIT, Zumba)",
+      "Basic diet plan",
+      "2 fitness assessments per month",
+      "Progress tracking support",
+      "Free Wi-Fi access",
+      "Mobile app access",
+      "Access to sauna (2 times per month)",
+      "Guest pass (1 per month)"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Premium",
+    "price": 70,
+    "billing": " $ Per Month",
+    "description": "Best for advanced users who want full fitness support.",
+    "features": [
+      "24/7 full gym access",
+      "Unlimited gym equipment access",
+      "Personal trainer (4 sessions per month)",
+      "All group classes included",
+      "Locker, shower, and towel service",
+      "Custom workout plan",
+      "Custom diet plan",
+      "Body composition analysis",
+      "Priority support",
+      "Sauna and steam room access",
+      "Unlimited guest passes",
+      "Supplement consultation",
+      "Recovery and stretching zone access"
+    ]
+  }
+]
