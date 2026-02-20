@@ -2,6 +2,7 @@ import React, { Suspense } from 'react';
 import DaisyNavbar from './Component/DaisyNav/DaisyNavbar';
 import Navbar from './Navbar/Navbar';
 import PricingOpsion from './PricingOpsion/PricingOpsion';
+import ResultChart from './Component/ResultChart/ResultChart';
 
 const pricingPromice = fetch('PricingData.json')
     .then(res=> res.json())
@@ -18,6 +19,8 @@ const App = () => {
                     <PricingOpsion pricingPromice={pricingPromice}></PricingOpsion>
                 </Suspense>
             </main>
+
+            <ResultChart></ResultChart>
             
 
             {/* <DaisyNavbar></DaisyNavbar> */}
