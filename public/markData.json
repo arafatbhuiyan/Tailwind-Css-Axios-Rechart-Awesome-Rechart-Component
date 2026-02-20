@@ -1,0 +1,47 @@
+[
+  {
+    "student_id": "S001",
+    "name": "Arafat Bhuiyan",
+    "mark": {
+      "math": 85,
+      "physics": 78,
+      "chemistry": 82
+    }
+  },
+  {
+    "student_id": "S002",
+    "name": "Rahim Ahmed",
+    "mark": {
+      "math": 92,
+      "physics": 88,
+      "chemistry": 90
+    }
+  },
+  {
+    "student_id": "S003",
+    "name": "Karim Hasan",
+    "mark": {
+      "math": 76,
+      "physics": 81,
+      "chemistry": 79
+    }
+  },
+  {
+    "student_id": "S004",
+    "name": "Nusrat Jahan",
+    "mark": {
+      "math": 89,
+      "physics": 84,
+      "chemistry": 91
+    }
+  },
+  {
+    "student_id": "S005",
+    "name": "Tanvir Hossain",
+    "mark": {
+      "math": 68,
+      "physics": 74,
+      "chemistry": 70
+    }
+  }
+]
